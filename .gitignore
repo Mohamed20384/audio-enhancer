@@ -1,0 +1,25 @@
+# environments and caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded models and local runs
+models/
+outputs/
+uploads/
+app/
+
+# media (keep docs/ images)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+!docs/**
+
+# secrets / local
+.env
+.streamlit/secrets.toml

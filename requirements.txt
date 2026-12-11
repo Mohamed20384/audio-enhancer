@@ -1,0 +1,31 @@
+# Versions below are the ones tested on Windows 11 / Python 3.11.
+#
+# PyTorch: setup.ps1 installs the CPU (+cpu) or CUDA (+cu128) build first. These
+# pins are satisfied by either build and stop pip from silently pulling a newer,
+# untested torch (clearvoice only asks for torch>=2.0.1).
+torch==2.7.1
+torchaudio==2.7.1
+torchvision==0.22.1
+
+# AI models
+deepfilternet==0.5.6          # DeepFilterNet3 noise suppression (needs deepfilterlib wheel, installed automatically)
+clearvoice==0.1.2             # ClearerVoice-Studio: MossFormer2_SR_48K / MossFormer2_SE_48K
+onnxruntime>=1.15,<2          # DNSMOS quality scoring
+huggingface-hub>=0.26.2       # model downloads
+
+# Audio / DSP
+numpy==1.26.4                 # deepfilternet and clearvoice both require numpy < 2
+scipy>=1.10.1
+soundfile==0.12.1             # pinned by clearvoice
+soxr>=0.3
+librosa==0.10.2.post1         # pinned by clearvoice
+numba>=0.58
+pyloudnorm==0.2.0
+
+# App
+streamlit>=1.42,<2
+matplotlib>=3.7
+
+# deepfilternet 0.5.6 declares packaging<24; keep pytest on a compatible release
+packaging==23.2
+pytest==8.3.5

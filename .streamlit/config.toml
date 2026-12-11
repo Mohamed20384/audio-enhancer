@@ -1,0 +1,18 @@
+[server]
+# local-only: do not expose the app on the network
+address = "localhost"
+maxUploadSize = 4096
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#1FD1C7"
+backgroundColor = "#17181B"
+secondaryBackgroundColor = "#2A2D33"
+textColor = "#E8EAED"
